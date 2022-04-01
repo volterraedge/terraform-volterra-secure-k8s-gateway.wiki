@@ -7,7 +7,7 @@ module "skg" {
 
 It will choose the latest release of this repo and the module found here: https://registry.terraform.io/modules/volterraedge/secure-k8s-gateway/volterra/latest
 
-To update this go into releases: https://github.com/volterraedge/terraform-volterra-secure-k8s-gateway/releases
+To update this and get the release to a newer commit version go into releases: https://github.com/volterraedge/terraform-volterra-secure-k8s-gateway/releases
 
 Set the branch to `main` and the release version to a version higher then the current version: 
 
