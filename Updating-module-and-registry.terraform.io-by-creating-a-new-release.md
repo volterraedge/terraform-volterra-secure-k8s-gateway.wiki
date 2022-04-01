@@ -12,3 +12,5 @@ To update this and get the release to a newer commit version go into releases: h
 Set the branch to `main` and the release version to a version higher then the current version: 
 
 ![image](https://user-images.githubusercontent.com/17516896/161325393-94b747ab-7d3c-4f60-9765-c68d5f8f2926.png)
+
+Create this new tag and then publish the release.  `registry.terraform.io` will then pick up this new version automatically. 
